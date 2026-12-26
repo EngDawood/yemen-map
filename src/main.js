@@ -6,9 +6,11 @@ import { strings } from './i18n.js';
 import { esc } from './ui.js';
 import { createGhurba } from './ghurba.js';
 import { inject } from '@vercel/analytics';
+import { injectSpeedInsights } from '@vercel/speed-insights';
 
-// Initialize Vercel Web Analytics
+// Initialize Vercel Web Analytics and Speed Insights
 inject();
+injectSpeedInsights();
 
 const $ = (id) => document.getElementById(id);
 const els = {
