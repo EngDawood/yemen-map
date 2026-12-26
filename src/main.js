@@ -5,6 +5,10 @@ import { createMap } from './map.js';
 import { strings } from './i18n.js';
 import { esc } from './ui.js';
 import { createGhurba } from './ghurba.js';
+import { inject } from '@vercel/analytics';
+
+// Initialize Vercel Web Analytics
+inject();
 
 const $ = (id) => document.getElementById(id);
 const els = {
